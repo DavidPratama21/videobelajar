@@ -7,7 +7,6 @@ export async function getProducts({
   maxPrice,
   studyField,
 }) {
-  // let query = "SELECT * FROM products WHERE 1=1";
   let query = `
     SELECT
       p.id AS productId,
